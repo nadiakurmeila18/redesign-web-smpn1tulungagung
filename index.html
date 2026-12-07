@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMP Negeri 1 Tulungagung — Portal Resmi Sekolah Unggulan</title>
+  <meta name="description" content="Portal resmi SMP Negeri 1 Tulungagung (Terakreditasi A, NPSN 20515524). Informasi profil, kurikulum, prestasi, sarpras, E-Library, berita, dan layanan kritik saran." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="top-utility">
+      <div class="container top-utility__inner">
+        <span>Jl. Jend. Basuki Rahmad No. 96, Tulungagung &bull; Telp. (0355) 321806 &bull; Akreditasi A</span>
+        <span class="top-utility__accent">NPSN: 20515524 | Portal SPMB &amp; Layanan Publik</span>
+      </div>
+    </div>
+    <div class="container navbar">
+      <a href="index.html" class="brand" aria-label="Beranda SMP Negeri 1 Tulungagung">
+        <svg class="brand__crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 3L42 10V23C42 33.8 34.3 42.6 24 45C13.7 42.6 6 33.8 6 23V10L24 3Z" fill="#EAB308" stroke="#0B4F6C" stroke-width="2.5"/>
+          <path d="M24 8L37 13V23C37 31.2 31.3 37.9 24 40C16.7 37.9 11 31.2 11 23V13L24 8Z" fill="#0B4F6C"/>
+          <path d="M24 14L27.2 20.5L34 21.5L29 26.3L30.2 33L24 29.8L17.8 33L19 26.3L14 21.5L20.8 20.5L24 14Z" fill="#EAB308"/>
+        </svg>
+        <div>
+          <div class="brand__name">SMP NEGERI 1 TULUNGAGUNG</div>
+          <div class="brand__sub">Berprestasi &bull; Berkarakter &bull; Berdaya Saing Global</div>
+        </div>
+      </a>
+
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link is-active">Beranda</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Sekolah</a></li>
+          <li><a href="akademik.html" class="nav-link">Akademik</a></li>
+          <li><a href="sarpras.html" class="nav-link">Data &amp; Sarpras</a></li>
+          <li><a href="berita.html" class="nav-link">Berita &amp; Unduhan</a></li>
+          <li><a href="ui-guide.html" class="nav-link">UI Guide</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="kritik-saran.html" class="btn btn--primary">Kritik &amp; Saran</a>
+        <button class="nav-toggle" type="button" data-drawer-open aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <aside class="mobile-drawer__panel" aria-label="Menu Mobile">
+      <div class="mobile-drawer__head">
+        <strong style="font-size:0.95rem;color:var(--color-primary);">Menu Navigasi</strong>
+        <button type="button" class="btn btn--text btn--sm" data-drawer-close aria-label="Tutup menu">✕ Tutup</button>
+      </div>
+      <ul class="mobile-drawer__nav">
+        <li><a href="index.html" class="is-active">Beranda</a></li>
+        <li><a href="profil.html">Profil Sekolah</a></li>
+        <li><a href="akademik.html">Akademik &amp; E-Library</a></li>
+        <li><a href="sarpras.html">Data &amp; Sarpras</a></li>
+        <li><a href="berita.html">Berita, Agenda &amp; Unduhan</a></li>
+        <li><a href="ui-guide.html">UI Guide &amp; Design System</a></li>
+      </ul>
+      <a href="kritik-saran.html" class="btn btn--primary" style="width:100%;">Kirim Kritik &amp; Saran</a>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="badge badge--gold">TERAKREDITASI A (UNGGUL) &bull; NPSN 20515524</span>
+          <h1 class="h1">Membentuk Generasi Berprestasi, Berkarakter &amp; Berdaya Saing Global</h1>
+          <p class="hero__desc">
+            Portal resmi SMP Negeri 1 Tulungagung. Mewujudkan ekosistem belajar berbasis budaya literasi, sikap ilmiah, teknologi digital, dan nilai luhur Profil Pelajar Pancasila.
+          </p>
+          <div class="hero__actions">
+            <a href="profil.html" class="btn btn--accent btn--lg">
+              Jelajahi Profil Sekolah
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a href="berita.html" class="btn btn--outline-inverse btn--lg">Info SPMB &amp; Agenda</a>
+          </div>
+        </div>
+
+        <div class="hero__showcase">
+          <div class="hero__visual">
+            <svg class="hero__visual-art" width="130" height="130" viewBox="0 0 24 24" fill="none" stroke="#EAB308" stroke-width="1.4" aria-hidden="true">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
+            </svg>
+            <span class="badge badge--gold" style="align-self:flex-start;">PRESTASI TERBARU 2026</span>
+            <div>
+              <h2 class="h4" style="color:#ffffff;margin-bottom:4px;">Juara Umum FLS2N &amp; Olimpiade Sains</h2>
+              <p style="font-size:0.84rem;color:#dbeff5;">Kompetisi Seni, Budaya Literasi, dan Karya Ilmiah Remaja SMP Negeri 1 Tulungagung.</p>
+            </div>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat-box">
+              <div class="hero__stat-val">856</div>
+              <div class="hero__stat-lbl">Siswa Aktif</div>
+            </div>
+            <div class="hero__stat-box">
+              <div class="hero__stat-val">45+</div>
+              <div class="hero__stat-lbl">Piala / Tahun</div>
+            </div>
+            <div class="hero__stat-box">
+              <div class="hero__stat-val">24</div>
+              <div class="hero__stat-lbl">Ekstrakurikuler</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Highlights Strip (Replaces dated LED hit counter) -->
+    <section class="highlights-strip" aria-label="Ringkasan Layanan Utama">
+      <div class="container grid-4">
+        <div class="highlight-item">
+          <div class="highlight-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+          </div>
+          <div>
+            <div class="highlight-item__title">Akreditasi A (Unggul)</div>
+            <p class="highlight-item__desc">Standar mutu pendidikan nasional terbaik di Kab. Tulungagung.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div>
+            <div class="highlight-item__title">E-Library &amp; Literasi</div>
+            <p class="highlight-item__desc">Akses katalog buku digital &amp; publikasi karya ilmiah siswa.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+          </div>
+          <div>
+            <div class="highlight-item__title">Agenda &amp; Akademik</div>
+            <p class="highlight-item__desc">Kalender evaluasi, kegiatan OSIS, serta informasi SPMB terpadu.</p>
+          </div>
+        </div>
+        <div class="highlight-item">
+          <div class="highlight-item__icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6,4 20,12 6,20"/></svg>
+          </div>
+          <div>
+            <div class="highlight-item__title">Video Profil &amp; Mars</div>
+            <p class="highlight-item__desc">Kenali budaya sekolah melalui video profil, mars, dan jingle resmi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sambutan Kepala Sekolah -->
+    <section class="section">
+      <div class="container sambutan-grid">
+        <aside class="card principal-card">
+          <div class="principal-card__photo">
+            <span class="badge badge--primary" style="align-self:flex-start;">KEPALA SEKOLAH</span>
+            <svg class="principal-card__avatar" viewBox="0 0 120 120" fill="none" aria-label="Ilustrasi Potret Kepala Sekolah">
+              <circle cx="60" cy="60" r="56" fill="#FFFFFF" stroke="#0B4F6C" stroke-width="2.5"/>
+              <circle cx="60" cy="44" r="18" fill="#0B4F6C"/>
+              <path d="M26 98C29 78 43 68 60 68C77 68 91 78 94 98" fill="#0B4F6C"/>
+              <path d="M55 68L60 88L65 68Z" fill="#DC2626"/>
+            </svg>
+            <span style="font-size:0.75rem;color:var(--color-primary);font-weight:600;">SMP Negeri 1 Tulungagung</span>
+          </div>
+          <h3 class="h4">Drs. Heni Hendarto, M.Pd.</h3>
+          <p style="font-size:0.84rem;color:var(--color-text-muted);">Kepala SMP Negeri 1 Tulungagung</p>
+        </aside>
+
+        <div style="display:flex;flex-direction:column;gap:18px;align-items:flex-start;">
+          <span class="overline">SAMBUTAN KEPALA SEKOLAH</span>
+          <h2 class="h2">Gerbang Informasi Digital Menuju Pendidikan Unggul &amp; Transparan</h2>
+          <blockquote class="pull-quote quote-serif">
+            “Pendidikan yang berkualitas adalah kolaborasi erat antara sekolah, siswa, dan orang tua melalui media informasi yang terbuka dan modern.”
+          </blockquote>
+          <p class="lead">
+            Assalamu’alaikum Warahmatullahi Wabarakatuh. Puji syukur ke hadirat Tuhan Yang Maha Esa sehingga website resmi SMP Negeri 1 Tulungagung hadir sebagai media informasi dan komunikasi bagi civitas akademika, orang tua siswa, dan masyarakat luas.
+          </p>
+          <div id="sambutan-more" class="sambutan-more">
+            <p style="margin-bottom:12px;">
+              Sebagai gerbang informasi digital, platform ini mencerminkan komitmen kami untuk terus berinovasi di era transformasi pendidikan. Di sini, Anda dapat mengakses informasi kurikulum, program unggulan, sarana prasarana, serta capaian prestasi peserta didik secara terstruktur.
+            </p>
+            <p>
+              Mari bersama-sama kita wujudkan generasi emas Tulungagung yang cerdas, berakhlak mulia, dan berwawasan global. Wassalamu’alaikum Warahmatullahi Wabarakatuh.
+            </p>
+          </div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <button id="sambutan-toggle" type="button" class="btn btn--secondary" aria-expanded="false">Baca Sambutan Lengkap</button>
+            <a href="profil.html" class="btn btn--text">Lihat Visi &amp; Misi &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Unggulan -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <span class="overline">PROGRAM &amp; LAYANAN UNGGULAN</span>
+            <h2 class="h2">Pilar Pembinaan Akademik &amp; Karakter</h2>
+          </div>
+          <a href="akademik.html" class="btn btn--tertiary">Lihat Semua Program</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--interactive program-card">
+            <div class="program-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2zM22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="h4">Kurikulum Merdeka &amp; Riset</h3>
+            <p style="font-size:0.9rem;color:var(--color-text-secondary);">Pembelajaran aktif berbasis proyek (P5), literasi sains, serta pengembangan karya ilmiah remaja untuk menyiapkan lulusan berdaya saing global.</p>
+            <a href="akademik.html#kurikulum" class="btn btn--text" style="align-self:flex-start;padding-left:0;">Pelajari Kurikulum &rarr;</a>
+          </article>
+
+          <article class="card card--interactive program-card">
+            <div class="program-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            </div>
+            <h3 class="h4">E-Library &amp; Literasi Digital</h3>
+            <p style="font-size:0.9rem;color:var(--color-text-secondary);">Perpustakaan digital terintegrasi yang memudahkan siswa mengakses buku ajar, referensi olimpiade, dan jurnal literasi kapan saja.</p>
+            <a href="akademik.html#elibrary" class="btn btn--text" style="align-self:flex-start;padding-left:0;">Buka Katalog E-Library &rarr;</a>
+          </article>
+
+          <article class="card card--interactive program-card">
+            <div class="program-card__icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+            </div>
+            <h3 class="h4">Ekstrakurikuler &amp; Prestasi</h3>
+            <p style="font-size:0.9rem;color:var(--color-text-secondary);">24 kegiatan pengembangan bakat terarah meliputi pembinaan OSN, FLS2N, Pramuka, Paskibra, olahraga prestasi, hingga seni tari &amp; paduan suara.</p>
+            <a href="akademik.html#ekskul" class="btn btn--text" style="align-self:flex-start;padding-left:0;">Jelajahi 24 Ekskul &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Berita & Agenda Terkini -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <span class="overline">KABAR TERKINI SEKOLAH</span>
+            <h2 class="h2">Berita, Prestasi &amp; Agenda Kegiatan</h2>
+          </div>
+          <a href="berita.html" class="btn btn--tertiary">Arsip Berita &amp; Unduhan</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--interactive article-card">
+            <div class="article-card__thumb article-card__thumb--gold">
+              <span class="badge badge--gold">Prestasi Siswa</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-accent-text);">Dokumentasi FLS2N Tingkat Kabupaten</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">24 November 2026</span>
+              <h3 class="h4">SMPN 1 Tulungagung Raih Juara Umum FLS2N Tingkat Kabupaten</h3>
+              <p class="article-card__excerpt">Kontingen seni tari, vokal solo, dan literasi siswa berhasil memborong medali emas serta melaju menuju seleksi tingkat Provinsi Jawa Timur.</p>
+              <a href="berita.html" class="btn btn--text" style="align-self:flex-start;padding-left:0;">Baca Selengkapnya &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card">
+            <div class="article-card__thumb">
+              <span class="badge badge--primary">Layanan Publik</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-primary);">Transformasi Layanan Administrasi</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">18 November 2026</span>
+              <h3 class="h4">Mengukir Layanan Prima: Digitalisasi Administrasi Publik Sekolah</h3>
+              <p class="article-card__excerpt">Peningkatan kecepatan layanan surat keterangan siswa, legalisir ijazah, serta pengaduan orang tua melalui portal layanan terpadu.</p>
+              <a href="berita.html" class="btn btn--text" style="align-self:flex-start;padding-left:0;">Baca Selengkapnya &rarr;</a>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card">
+            <div class="article-card__thumb article-card__thumb--slate">
+              <span class="badge badge--neutral">Agenda Akademik</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-secondary);">Workshop Literasi &amp; KIR</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">10 November 2026</span>
+              <h3 class="h4">Workshop Karya Ilmiah Remaja &amp; Budaya Literasi Abad 21</h3>
+              <p class="article-card__excerpt">Pelatihan penulisan riset ilmiah bagi siswa kelas VII dan VIII bekerja sama dengan tim pembina olimpiade dan perpustakaan daerah.</p>
+              <a href="berita.html" class="btn btn--text" style="align-self:flex-start;padding-left:0;">Baca Selengkapnya &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multimedia & Identitas Budaya (Replaces dated beveled Video/Mars/Jingle banners) -->
+    <section class="section section--subtle">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <span class="overline">MULTIMEDIA RESMI SEKOLAH</span>
+            <h2 class="h2">Video Profil, Mars &amp; Jingle SMPN 1</h2>
+          </div>
+          <a href="sarpras.html" class="btn btn--secondary">Buka Galeri Lengkap</a>
+        </div>
+
+        <div class="media-strip">
+          <button type="button" class="card card--interactive media-tile"
+            data-media-title="Video Profil SMP Negeri 1 Tulungagung"
+            data-media-meta="Durasi 04:30 • HD Sekolah"
+            data-media-desc="Tur virtual lingkungan sekolah di Jl. Jend. Basuki Rahmad No. 96, ruang laboratorium IPA & TIK, kegiatan KBM Kurikulum Merdeka, serta pembinaan ekstrakurikuler."
+            data-media-lyrics="Sorotan utama: Visi berdaya saing global, ruang literasi E-Library, dan profil prestasi siswa tingkat provinsi hingga nasional.">
+            <span class="media-tile__play">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6,4 20,12 6,20"/></svg>
+            </span>
+            <div>
+              <strong style="display:block;font-size:1rem;">Video Profil Sekolah</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-secondary);">Tur fasilitas &amp; atmosfer belajar (04:30)</span>
+            </div>
+          </button>
+
+          <button type="button" class="card card--interactive media-tile"
+            data-media-title="Mars SMP Negeri 1 Tulungagung"
+            data-media-meta="Lagu Kebanggaan Civitas Akademika"
+            data-media-desc="Mars resmi yang dinyanyikan pada setiap upacara bendera dan momen prestasi sekolah sebagai pengobar semangat belajar dan pengabdian."
+            data-media-lyrics="“Derap langkah putra-putri SMP Negeri Satu Tulungagung / Menuntut ilmu, berbudi luhur, meraih cita bangsa...”">
+            <span class="media-tile__play">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </span>
+            <div>
+              <strong style="display:block;font-size:1rem;">Mars SMPN 1 Tulungagung</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-secondary);">Audio &amp; lirik lagu resmi sekolah</span>
+            </div>
+          </button>
+
+          <button type="button" class="card card--interactive media-tile"
+            data-media-title="Jingle Semangat SMPN 1"
+            data-media-meta="Jingle Budaya Literasi &amp; Prestasi"
+            data-media-desc="Jingle ceria khas siswa SMP Negeri 1 Tulungagung yang mengiringi kegiatan MPLS, pentas seni, dan lomba antarkelas."
+            data-media-lyrics="“SMPN Satu Tulungagung! Cerdas berkarakter, literasi berjaya, siap melangkah mendunia!”">
+            <span class="media-tile__play">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+            </span>
+            <div>
+              <strong style="display:block;font-size:1rem;">Jingle SMPN 1</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-secondary);">Irama penyemangat MPLS &amp; OSIS</span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimoni & CTA -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <span class="overline">SUARA WARGA SEKOLAH</span>
+            <h2 class="h2">Dipercaya oleh Orang Tua, Siswa &amp; Alumni</h2>
+          </div>
+        </div>
+
+        <div class="grid-3" style="margin-bottom:48px;">
+          <article class="card testimonial-card">
+            <p class="quote-serif">“Jadwal agenda semester dan pengumuman sekolah sekarang jauh lebih mudah diakses lewat ponsel maupun laptop tanpa bingung mencari menu.”</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">RK</div>
+              <div>
+                <strong style="display:block;font-size:0.9rem;">Ibu Ratna Kusuma</strong>
+                <span style="font-size:0.8rem;color:var(--color-text-muted);">Wali Murid Kelas VIII-A</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card">
+            <p class="quote-serif">“Melalui pembinaan KIR dan fasilitas laboratorium IPA yang lengkap, saya berkesempatan mewakili Tulungagung di ajang Olimpiade Sains.”</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">NP</div>
+              <div>
+                <strong style="display:block;font-size:0.9rem;">Nadia Putri Larasati</strong>
+                <span style="font-size:0.8rem;color:var(--color-text-muted);">Siswa Berprestasi Kelas IX</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card testimonial-card">
+            <p class="quote-serif">“Budaya disiplin dan dukungan para guru di SMPN 1 Tulungagung menjadi fondasi kuat hingga saya melanjutkan studi di perguruan tinggi negeri.”</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">BP</div>
+              <div>
+                <strong style="display:block;font-size:0.9rem;">Bagas Pratama, S.T.</strong>
+                <span style="font-size:0.8rem;color:var(--color-text-muted);">Alumni Angkatan 2019</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-banner">
+          <div style="max-width:680px;">
+            <h2 class="h3" style="margin-bottom:8px;">Punya Masukan, Pertanyaan, atau Kebutuhan Informasi PPDB?</h2>
+            <p style="color:#dbeff5;">Sampaikan kritik, saran, atau hubungi tim Humas SMP Negeri 1 Tulungagung secara langsung dan transparan.</p>
+          </div>
+          <a href="kritik-saran.html" class="btn btn--accent btn--lg">
+            Kirim Kritik &amp; Saran
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Multimedia Modal -->
+  <div id="media-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="media-modal-title">
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" data-modal-close aria-label="Tutup jendela">✕</button>
+      <span class="badge badge--primary" data-modal-meta style="margin-bottom:10px;">Media Sekolah</span>
+      <h3 id="media-modal-title" class="h3" data-modal-title style="margin-bottom:10px;">Judul Media</h3>
+      <p data-modal-desc style="color:var(--color-text-secondary);margin-bottom:16px;"></p>
+      <div style="background:var(--color-brand-tint,#e6f3f7);padding:18px;border-radius:12px;border:1px solid var(--color-border);">
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:10px;">
+          <span style="width:36px;height:36px;border-radius:50%;background:var(--color-primary);color:#fff;display:inline-flex;align-items:center;justify-content:center;">▶</span>
+          <strong style="font-size:0.9rem;color:var(--color-primary);">Pratinjau Naskah / Lirik Resmi</strong>
+        </div>
+        <p data-modal-lyrics class="quote-serif" style="font-size:0.98rem;color:var(--color-text-primary);"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
+            <svg width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path d="M24 3L42 10V23C42 33.8 34.3 42.6 24 45C13.7 42.6 6 33.8 6 23V10L24 3Z" fill="#EAB308" stroke="#FFFFFF" stroke-width="2"/>
+              <path d="M24 8L37 13V23C37 31.2 31.3 37.9 24 40C16.7 37.9 11 31.2 11 23V13L24 8Z" fill="#0B4F6C"/>
+              <path d="M24 14L27.2 20.5L34 21.5L29 26.3L30.2 33L24 29.8L17.8 33L19 26.3L14 21.5L20.8 20.5L24 14Z" fill="#EAB308"/>
+            </svg>
+            <strong style="color:#ffffff;font-size:1.05rem;">SMP Negeri 1 Tulungagung</strong>
+          </div>
+          <p style="font-size:0.875rem;line-height:1.6;color:#94a3b8;">
+            Lembaga pendidikan menengah pertama unggulan terakreditasi A di Kabupaten Tulungagung yang berfokus pada prestasi akademik, budaya literasi, dan karakter.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Kontak Kami</h4>
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Jl. Jend. Basuki Rahmad No. 96, Tulungagung 66212</span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>Telp. (0355) 321806 &bull; Fax. (0355) 333061</span>
+            </div>
+            <div class="footer-contact-row">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+              <span>humas.smpn1tulungagung@gmail.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Menu Utama</h4>
+          <ul class="footer-list">
+            <li><a href="profil.html">Profil Sekolah</a></li>
+            <li><a href="akademik.html">Program &amp; Kurikulum</a></li>
+            <li><a href="sarpras.html">Sarana &amp; Prasarana</a></li>
+            <li><a href="berita.html">Berita &amp; Agenda</a></li>
+            <li><a href="kritik-saran.html">Kritik &amp; Saran</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Tautan Eksternal</h4>
+          <ul class="footer-list">
+            <li><a href="https://www.kemdikbud.go.id" target="_blank" rel="noopener">Kemendikdasmen RI</a></li>
+            <li><a href="https://tulungagung.go.id" target="_blank" rel="noopener">Pemkab Tulungagung</a></li>
+            <li><a href="akademik.html#elibrary">E-Library Sekolah</a></li>
+            <li><a href="berita.html#unduhan">Unduhan Dokumen</a></li>
+            <li><a href="ui-guide.html">UI Guide (Design System)</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SMP Negeri 1 Tulungagung. Seluruh hak cipta dilindungi.</span>
+        <span class="footer-bottom__tag">Redesign UI/UX &mdash; Tugas Perancangan Interaksi</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

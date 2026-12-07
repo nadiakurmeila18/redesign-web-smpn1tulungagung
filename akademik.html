@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akademik &amp; E-Library — SMP Negeri 1 Tulungagung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="top-utility">
+      <div class="container top-utility__inner">
+        <span>Jl. Jend. Basuki Rahmad No. 96, Tulungagung &bull; Telp. (0355) 321806 &bull; Akreditasi A</span>
+        <span class="top-utility__accent">NPSN: 20515524 | Portal SPMB &amp; Layanan Publik</span>
+      </div>
+    </div>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <svg class="brand__crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 3L42 10V23C42 33.8 34.3 42.6 24 45C13.7 42.6 6 33.8 6 23V10L24 3Z" fill="#EAB308" stroke="#0B4F6C" stroke-width="2.5"/>
+          <path d="M24 8L37 13V23C37 31.2 31.3 37.9 24 40C16.7 37.9 11 31.2 11 23V13L24 8Z" fill="#0B4F6C"/>
+          <path d="M24 14L27.2 20.5L34 21.5L29 26.3L30.2 33L24 29.8L17.8 33L19 26.3L14 21.5L20.8 20.5L24 14Z" fill="#EAB308"/>
+        </svg>
+        <div>
+          <div class="brand__name">SMP NEGERI 1 TULUNGAGUNG</div>
+          <div class="brand__sub">Berprestasi &bull; Berkarakter &bull; Berdaya Saing Global</div>
+        </div>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Sekolah</a></li>
+          <li><a href="akademik.html" class="nav-link is-active">Akademik</a></li>
+          <li><a href="sarpras.html" class="nav-link">Data &amp; Sarpras</a></li>
+          <li><a href="berita.html" class="nav-link">Berita &amp; Unduhan</a></li>
+          <li><a href="ui-guide.html" class="nav-link">UI Guide</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="kritik-saran.html" class="btn btn--primary">Kritik &amp; Saran</a>
+        <button class="nav-toggle" type="button" data-drawer-open aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <aside class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <strong style="color:var(--color-primary);">Menu Navigasi</strong>
+        <button type="button" class="btn btn--text btn--sm" data-drawer-close>✕ Tutup</button>
+      </div>
+      <ul class="mobile-drawer__nav">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil Sekolah</a></li>
+        <li><a href="akademik.html" class="is-active">Akademik &amp; E-Library</a></li>
+        <li><a href="sarpras.html">Data &amp; Sarpras</a></li>
+        <li><a href="berita.html">Berita, Agenda &amp; Unduhan</a></li>
+        <li><a href="ui-guide.html">UI Guide &amp; Design System</a></li>
+      </ul>
+      <a href="kritik-saran.html" class="btn btn--primary" style="width:100%;">Kirim Kritik &amp; Saran</a>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Beranda</a> <span>/</span> <span>Akademik &amp; E-Library</span></div>
+        <h1 class="h2" style="margin-bottom:8px;">Program Akademik, Ekstrakurikuler &amp; E-Library</h1>
+        <p style="color:#dbeff5;max-width:68ch;">Pusat informasi kurikulum merdeka, pembinaan lomba prestasi, serta katalog perpustakaan digital SMP Negeri 1 Tulungagung.</p>
+      </div>
+    </section>
+
+    <section id="kurikulum" class="section">
+      <div class="container">
+        <span class="overline">KURIKULUM MERDEKA</span>
+        <h2 class="h2" style="margin:6px 0 24px;">3 Fokus Pembelajaran Akademik</h2>
+        <div class="grid-3">
+          <article class="card program-card">
+            <span class="badge badge--primary" style="align-self:flex-start;">Intrakurikuler</span>
+            <h3 class="h4">Pembelajaran Berdiferensiasi</h3>
+            <p style="font-size:0.9rem;color:var(--color-text-secondary);">Mengakomodasi gaya belajar siswa kelas VII–IX dengan penguatan literasi membaca, numerasi, sains, dan bahasa asing.</p>
+          </article>
+          <article class="card program-card">
+            <span class="badge badge--gold" style="align-self:flex-start;">Proyek P5</span>
+            <h3 class="h4">Penguatan Karakter &amp; Riset</h3>
+            <p style="font-size:0.9rem;color:var(--color-text-secondary);">Proyek Penguatan Profil Pelajar Pancasila bertema kewirausahaan, kearifan lokal Tulungagung, dan teknologi ramah lingkungan.</p>
+          </article>
+          <article class="card program-card">
+            <span class="badge badge--success" style="align-self:flex-start;">Akselerasi Bakat</span>
+            <h3 class="h4">Klinik Olimpiade OSN &amp; KIR</h3>
+            <p style="font-size:0.9rem;color:var(--color-text-secondary);">Pembinaan intensif Matematika, IPA, IPS, dan Karya Ilmiah Remaja menuju kompetisi tingkat provinsi dan nasional.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ekskul" class="section section--surface" data-filter-scope>
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <span class="overline">PENGEMBANGAN BAKAT</span>
+            <h2 class="h2">Daftar Ekstrakurikuler Sekolah</h2>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <div class="pill-tabs" role="tablist" aria-label="Filter Ekstrakurikuler">
+            <button type="button" class="pill-tab is-active" data-filter-btn="all">Semua</button>
+            <button type="button" class="pill-tab" data-filter-btn="akademik">Sains &amp; Literasi</button>
+            <button type="button" class="pill-tab" data-filter-btn="seni">Seni &amp; Budaya</button>
+            <button type="button" class="pill-tab" data-filter-btn="olahraga">Olahraga &amp; Bela Negara</button>
+          </div>
+          <input type="search" class="form-control" style="max-width:280px;" placeholder="Cari ekstrakurikuler..." data-filter-search aria-label="Cari ekstrakurikuler" />
+        </div>
+
+        <div class="grid-3">
+          <article class="card program-card" data-filter-item data-category="akademik">
+            <span class="badge badge--primary" style="align-self:flex-start;">Sains &amp; Literasi</span>
+            <h3 class="h4">Karya Ilmiah Remaja (KIR)</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Latihan riset ilmiah, penulisan esai, dan eksperimen laboratorium setiap Jumat.</p>
+          </article>
+          <article class="card program-card" data-filter-item data-category="akademik">
+            <span class="badge badge--primary" style="align-self:flex-start;">Sains &amp; Literasi</span>
+            <h3 class="h4">English Club &amp; Jurnalistik</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Debat bahasa Inggris, storytelling, dan pengelolaan majalah dinding digital sekolah.</p>
+          </article>
+          <article class="card program-card" data-filter-item data-category="seni">
+            <span class="badge badge--gold" style="align-self:flex-start;">Seni &amp; Budaya</span>
+            <h3 class="h4">Tari Tradisional &amp; Karawitan</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Pelestarian seni tari Jawa Timur &amp; karawitan peraih medali emas FLS2N.</p>
+          </article>
+          <article class="card program-card" data-filter-item data-category="seni">
+            <span class="badge badge--gold" style="align-self:flex-start;">Seni &amp; Budaya</span>
+            <h3 class="h4">Paduan Suara &amp; Musik</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Vokal grup, ansambel musik sekolah, dan pengisi upacara resmi daerah.</p>
+          </article>
+          <article class="card program-card" data-filter-item data-category="olahraga">
+            <span class="badge badge--success" style="align-self:flex-start;">Olahraga &amp; Bela Negara</span>
+            <h3 class="h4">Pramuka &amp; Paskibra</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Pembentukan kepemimpinan, kedisiplinan baris-berbaris, dan kepanduan.</p>
+          </article>
+          <article class="card program-card" data-filter-item data-category="olahraga">
+            <span class="badge badge--success" style="align-self:flex-start;">Olahraga &amp; Bela Negara</span>
+            <h3 class="h4">Basket, Futsal &amp; Bulutangkis</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Pembinaan atlet muda menuju kompetisi O2SN &amp; kejuaraan antarpelajar.</p>
+          </article>
+        </div>
+        <p data-filter-empty style="display:none;margin-top:20px;color:var(--color-text-muted);">Tidak ditemukan ekstrakurikuler yang sesuai pencarian Anda.</p>
+      </div>
+    </section>
+
+    <section id="elibrary" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__title">
+            <span class="overline">PERPUSTAKAAN DIGITAL</span>
+            <h2 class="h2">Koleksi Pilihan E-Library SMPN 1</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card program-card">
+            <span class="badge badge--primary" style="align-self:flex-start;">Matematika &amp; Sains</span>
+            <h3 class="h4">Modul Persiapan OSN IPA &amp; Matematika</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Kumpulan soal olimpiade terpadu beserta pembahasan lengkap oleh tim guru pembina.</p>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="Modul_OSN_SMPN1.pdf">Akses E-Book (PDF)</button>
+          </article>
+          <article class="card program-card">
+            <span class="badge badge--gold" style="align-self:flex-start;">Literasi &amp; Bahasa</span>
+            <h3 class="h4">Antologi Karya Tulis Siswa 2026</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Kompilasi cerpen, puisi, dan artikel ilmiah remaja karya peserta didik SMPN 1 Tulungagung.</p>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="Antologi_Literasi_2026.pdf">Akses E-Book (PDF)</button>
+          </article>
+          <article class="card program-card">
+            <span class="badge badge--neutral" style="align-self:flex-start;">Panduan Belajar</span>
+            <h3 class="h4">Buku Saku Proyek P5 Kurikulum Merdeka</h3>
+            <p style="font-size:0.88rem;color:var(--color-text-secondary);">Pedoman pelaksanaan proyek lintas mata pelajaran bagi siswa kelas VII, VIII, dan IX.</p>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="Panduan_Proyek_P5.pdf">Akses E-Book (PDF)</button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 SMP Negeri 1 Tulungagung. Jl. Jend. Basuki Rahmad No. 96, Tulungagung.</span>
+        <span class="footer-bottom__tag"><a href="index.html" style="color:var(--color-accent);text-decoration:none;">&larr; Kembali ke Beranda</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

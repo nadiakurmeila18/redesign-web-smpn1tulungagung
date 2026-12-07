@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berita, Agenda &amp; Unduhan — SMP Negeri 1 Tulungagung</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:ital,wght@0,600;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="top-utility">
+      <div class="container top-utility__inner">
+        <span>Jl. Jend. Basuki Rahmad No. 96, Tulungagung &bull; Telp. (0355) 321806 &bull; Akreditasi A</span>
+        <span class="top-utility__accent">NPSN: 20515524 | Portal SPMB &amp; Layanan Publik</span>
+      </div>
+    </div>
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <svg class="brand__crest" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <path d="M24 3L42 10V23C42 33.8 34.3 42.6 24 45C13.7 42.6 6 33.8 6 23V10L24 3Z" fill="#EAB308" stroke="#0B4F6C" stroke-width="2.5"/>
+          <path d="M24 8L37 13V23C37 31.2 31.3 37.9 24 40C16.7 37.9 11 31.2 11 23V13L24 8Z" fill="#0B4F6C"/>
+          <path d="M24 14L27.2 20.5L34 21.5L29 26.3L30.2 33L24 29.8L17.8 33L19 26.3L14 21.5L20.8 20.5L24 14Z" fill="#EAB308"/>
+        </svg>
+        <div>
+          <div class="brand__name">SMP NEGERI 1 TULUNGAGUNG</div>
+          <div class="brand__sub">Berprestasi &bull; Berkarakter &bull; Berdaya Saing Global</div>
+        </div>
+      </a>
+      <nav aria-label="Navigasi utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="profil.html" class="nav-link">Profil Sekolah</a></li>
+          <li><a href="akademik.html" class="nav-link">Akademik</a></li>
+          <li><a href="sarpras.html" class="nav-link">Data &amp; Sarpras</a></li>
+          <li><a href="berita.html" class="nav-link is-active">Berita &amp; Unduhan</a></li>
+          <li><a href="ui-guide.html" class="nav-link">UI Guide</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a href="kritik-saran.html" class="btn btn--primary">Kritik &amp; Saran</a>
+        <button class="nav-toggle" type="button" data-drawer-open aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-drawer-close></div>
+    <aside class="mobile-drawer__panel">
+      <div class="mobile-drawer__head">
+        <strong style="color:var(--color-primary);">Menu Navigasi</strong>
+        <button type="button" class="btn btn--text btn--sm" data-drawer-close>✕ Tutup</button>
+      </div>
+      <ul class="mobile-drawer__nav">
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil Sekolah</a></li>
+        <li><a href="akademik.html">Akademik &amp; E-Library</a></li>
+        <li><a href="sarpras.html">Data &amp; Sarpras</a></li>
+        <li><a href="berita.html" class="is-active">Berita, Agenda &amp; Unduhan</a></li>
+        <li><a href="ui-guide.html">UI Guide &amp; Design System</a></li>
+      </ul>
+      <a href="kritik-saran.html" class="btn btn--primary" style="width:100%;">Kirim Kritik &amp; Saran</a>
+    </aside>
+  </div>
+
+  <main id="main-content">
+    <section class="page-banner">
+      <div class="container">
+        <div class="breadcrumb"><a href="index.html">Beranda</a> <span>/</span> <span>Berita, Agenda &amp; Unduhan</span></div>
+        <h1 class="h2" style="margin-bottom:8px;">Berita Sekolah, Agenda &amp; Pusat Unduhan</h1>
+        <p style="color:#dbeff5;max-width:68ch;">Informasi terkurasi, relevan, dan mutakhir mengenai prestasi siswa, agenda semester, serta dokumen resmi yang dapat diunduh.</p>
+      </div>
+    </section>
+
+    <section class="section" data-filter-scope>
+      <div class="container">
+        <div class="filter-bar">
+          <div class="pill-tabs" role="tablist" aria-label="Filter Berita dan Agenda">
+            <button type="button" class="pill-tab is-active" data-filter-btn="all">Semua Kabar</button>
+            <button type="button" class="pill-tab" data-filter-btn="prestasi">Prestasi</button>
+            <button type="button" class="pill-tab" data-filter-btn="layanan">Layanan Sekolah</button>
+            <button type="button" class="pill-tab" data-filter-btn="agenda">Agenda</button>
+          </div>
+          <input type="search" class="form-control" style="max-width:300px;" placeholder="Cari berita atau agenda..." data-filter-search aria-label="Cari berita atau agenda" />
+        </div>
+
+        <div class="grid-3">
+          <article class="card card--interactive article-card" data-filter-item data-category="prestasi">
+            <div class="article-card__thumb article-card__thumb--gold">
+              <span class="badge badge--gold">Prestasi</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-accent-text);">FLS2N Kabupaten Tulungagung</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">24 November 2026</span>
+              <h2 class="h4">SMPN 1 Tulungagung Raih Juara Umum FLS2N Tingkat Kabupaten</h2>
+              <p class="article-card__excerpt">Kontingen seni tari, vokal solo, dan literasi siswa berhasil memborong medali emas serta melaju ke tingkat provinsi.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card" data-filter-item data-category="layanan">
+            <div class="article-card__thumb">
+              <span class="badge badge--primary">Layanan Sekolah</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-primary);">Pelayanan Publik Administratif</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">18 November 2026</span>
+              <h2 class="h4">Mengukir Layanan Prima: Digitalisasi Administrasi Publik Sekolah</h2>
+              <p class="article-card__excerpt">Peningkatan layanan surat keterangan aktif siswa, legalisir ijazah, dan pengaduan orang tua berbasis portal daring.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card" data-filter-item data-category="agenda">
+            <div class="article-card__thumb article-card__thumb--slate">
+              <span class="badge badge--neutral">Agenda</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-secondary);">Workshop Literasi &amp; KIR</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">10 November 2026</span>
+              <h2 class="h4">Workshop Karya Ilmiah Remaja &amp; Budaya Literasi Abad 21</h2>
+              <p class="article-card__excerpt">Pembekalan metodologi riset ilmiah bagi siswa kelas VII &amp; VIII bersama pembina olimpiade sains.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card" data-filter-item data-category="agenda">
+            <div class="article-card__thumb">
+              <span class="badge badge--primary">Agenda</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-primary);">Asesmen Sumatif Akhir Semester</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">14 Desember 2026</span>
+              <h2 class="h4">Jadwal Penilaian Akhir Semester Ganjil &amp; Pembagian Rapor</h2>
+              <p class="article-card__excerpt">Rangkaian asesmen berbasis komputer berlangsung 7–12 Desember, dilanjutkan penerimaan rapor oleh wali murid.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card" data-filter-item data-category="prestasi">
+            <div class="article-card__thumb article-card__thumb--gold">
+              <span class="badge badge--gold">Prestasi</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-accent-text);">Olimpiade Sains Nasional</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">28 Oktober 2026</span>
+              <h2 class="h4">Tim Sains SMPN 1 Lolos Seleksi Provinsi Bidang IPA &amp; Matematika</h2>
+              <p class="article-card__excerpt">Tiga delegasi siswa berhasil menembus peringkat teratas tingkat kabupaten dan siap berkompetisi di Surabaya.</p>
+            </div>
+          </article>
+
+          <article class="card card--interactive article-card" data-filter-item data-category="layanan">
+            <div class="article-card__thumb article-card__thumb--slate">
+              <span class="badge badge--neutral">Layanan Sekolah</span>
+              <span style="font-size:0.8rem;font-weight:600;color:var(--color-secondary);">Informasi SPMB / PPDB</span>
+            </div>
+            <div class="article-card__body">
+              <span class="article-card__date">15 Oktober 2026</span>
+              <h2 class="h4">Panduan Awal Persiapan Jalur Prestasi &amp; Zonasi SPMB Tulungagung</h2>
+              <p class="article-card__excerpt">Informasi syarat administratif, dokumen piagam prestasi, dan jadwal verifikasi berkas calon peserta didik baru.</p>
+            </div>
+          </article>
+        </div>
+        <p data-filter-empty style="display:none;margin-top:20px;color:var(--color-text-muted);">Tidak ada artikel atau agenda yang cocok dengan kata kunci Anda.</p>
+      </div>
+    </section>
+
+    <section id="unduhan" class="section section--surface">
+      <div class="container">
+        <span class="overline">PUSAT UNDUHAN (DOWNLOAD)</span>
+        <h2 class="h2" style="margin:6px 0 24px;">Dokumen &amp; Formulir Resmi Sekolah</h2>
+        <div class="grid-2">
+          <div class="card" style="padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+            <div>
+              <strong style="display:block;">Kalender Pendidikan Tahun Ajaran 2026/2027</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-muted);">PDF &bull; 420 KB &bull; Diperbarui Nov 2026</span>
+            </div>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="Kalender_Pendidikan_2026_2027.pdf">Unduh PDF</button>
+          </div>
+          <div class="card" style="padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+            <div>
+              <strong style="display:block;">Tata Tertib Peserta Didik SMPN 1 Tulungagung</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-muted);">PDF &bull; 310 KB &bull; Dokumen Kesiswaan</span>
+            </div>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="Tata_Tertib_Siswa_SMPN1.pdf">Unduh PDF</button>
+          </div>
+          <div class="card" style="padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+            <div>
+              <strong style="display:block;">Formulir Pendaftaran Ekstrakurikuler</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-muted);">PDF &bull; 185 KB &bull; Tahun Ajaran Baru</span>
+            </div>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="Formulir_Ekskul_SMPN1.pdf">Unduh PDF</button>
+          </div>
+          <div class="card" style="padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;">
+            <div>
+              <strong style="display:block;">Standar Pelayanan Publik &amp; Legalisir Ijazah</strong>
+              <span style="font-size:0.82rem;color:var(--color-text-muted);">PDF &bull; 275 KB &bull; Bagian Tata Usaha</span>
+            </div>
+            <button type="button" class="btn btn--secondary btn--sm" data-download-doc="SOP_Pelayanan_Publik.pdf">Unduh PDF</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="padding-top:0;">
+        <span>&copy; 2026 SMP Negeri 1 Tulungagung. Jl. Jend. Basuki Rahmad No. 96, Tulungagung.</span>
+        <span class="footer-bottom__tag"><a href="index.html" style="color:var(--color-accent);text-decoration:none;">&larr; Kembali ke Beranda</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
